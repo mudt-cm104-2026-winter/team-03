@@ -6,7 +6,10 @@ Example:
 - Entries can be deleted (#7)
 -->
 
+
 ## Unreleased
 
+- Document the Mini-SIEM log entry format.
+- Use GitHub usernames instead of real names in the Team table.
+- Add Sources and Use of AI sections to the root README.
 - Start from the repository template
-- Add Sources and Use of AI sections to the root README- Use GitHub usernames instead of real names in the Team table
