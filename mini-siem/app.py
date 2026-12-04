@@ -16,7 +16,7 @@ init_db()                                                       # [storage] TC
 @app.route("/", methods=["GET", "POST"])
 def index():
     message = None
-    if request.method == "POST":                                # [log-form] Ludwig
+    if request.method == "POST":                                # [log-form] Lurex225
         text = request.form.get("logs", "")
         lines = [ln for ln in text.splitlines() if ln.strip()]
         message = f"Received {len(lines)} lines."
@@ -29,9 +29,9 @@ def index():
         "index.html",
         message=message,
         total=len(entries),
-        counts=count_by_event(entries),                         # [count-events] Ramon
-        top=top_ips(entries),                                   # [top-ips] Ludwig
-        alerts=find_alerts(entries),                            # [alerts] Ramon
+        counts=count_by_event(entries),                         # [count-events] rafervi
+        top=top_ips(entries),                                   # [top-ips] Lurex225
+        alerts=find_alerts(entries),                            # [alerts] rafervi
     )
 
 

@@ -24,11 +24,11 @@ More: [docs/how-to-run.md](docs/how-to-run.md)
 
 <!-- Each person adds ONE row in their first PR. All three GitHub usernames must be here. -->
 
-| Name | GitHub username | Parts |
-|---|---|---|
-| Ludwig | @Lurex225 | Log form, top IPs, README and CHANGELOG |
-| TC | @tadiwachihota877-byte | Parser, storage, review guide |
-| Ramon | @rafervi | Sample logs, event counts, alerts, glossary |
+| GitHub username | Parts |
+|---|---|
+| @Lurex225 | Log form, top IPs, README and CHANGELOG |
+| @tadiwachihota877-byte | Parser, storage, review guide |
+| @rafervi | Sample logs, event counts, alerts, glossary |
 
 ## How we work
 
@@ -44,13 +44,13 @@ More: [docs/how-to-run.md](docs/how-to-run.md)
 ## Sources
 
 | Date | Source | What we used it for |
-|---|---|---|
+|---|---|
 | 2026-11-10 | Flask documentation | Routes, templates, forms |
 | 2026-11-10 | Python docs: `sqlite3`, `ipaddress`, `collections.Counter` | Storage, IP validation, counting |
 
 ## Use of AI
 
 | Date | Tool | What for | How we checked it |
-|---|---|---|---|
+|---|---|---|
 | 2026-11-09 | Claude | Project idea, split of tasks, drafts of issue texts and README template | Team read it, changed it to fit our repo and rules |
 | 2026-11-10 | Claude | Reference code for parser, storage, detection, app and tests; Git command guide | TODO: write what you really did (ran the tests, read every line, changed X) |

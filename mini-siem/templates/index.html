@@ -15,7 +15,7 @@
 <body>
   <h1>Mini SIEM</h1>
 
-  <!-- [log-form] Ludwig -->
+  <!-- [log-form] Lurex225 -->
   <form method="post">
     <label for="logs">Paste log lines (one per line):</label>
     <textarea id="logs" name="logs" rows="8"
@@ -24,11 +24,11 @@
   </form>
   {% if message %}<p>{{ message }}</p>{% endif %}
 
-  <!-- [alerts] Ramon -->
+  <!-- [alerts] rafervi -->
   {% for a in alerts %}<div class="alert">&#9888; {{ a }}</div>{% endfor %}
 
   <div class="cols">
-    <!-- [count-events] Ramon -->
+    <!-- [count-events] rafervi -->
     <div>
       <h2>Events ({{ total }} total)</h2>
       <table>
@@ -36,7 +36,7 @@
         {% for event, n in counts.items() %}<tr><td>{{ event }}</td><td>{{ n }}</td></tr>{% endfor %}
       </table>
     </div>
-    <!-- [top-ips] Ludwig -->
+    <!-- [top-ips] Lurex225 -->
     <div>
       <h2>Top source IPs</h2>
       <table>

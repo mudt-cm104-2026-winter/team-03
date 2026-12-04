@@ -9,4 +9,4 @@ Example:
 ## Unreleased
 
 - Start from the repository template
-- Add Sources and Use of AI sections to the root README
+- Add Sources and Use of AI sections to the root README- Use GitHub usernames instead of real names in the Team table
