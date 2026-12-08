@@ -32,3 +32,9 @@ def test_alerts_severity():
         "HIGH: 192.0.2.20 had 5 failed logins",
         "MEDIUM: 192.0.2.10 had 4 failed logins",
     ]
+
+
+def test_alerts_custom_high_threshold():
+    data = [e("192.0.2.10", "FAILED_LOGIN")] * 4
+    assert find_alerts(data) == ["MEDIUM: 192.0.2.10 had 4 failed logins"]
+    assert find_alerts(data, high_threshold=4) == ["HIGH: 192.0.2.10 had 4 failed logins"]

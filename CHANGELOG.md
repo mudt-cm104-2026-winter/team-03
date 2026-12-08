@@ -5,7 +5,8 @@
 Example:
 - Entries can be deleted (#7)
 -->
-
+- Add Sources and Use of AI sections to the root README- Use GitHub usernames instead of real names in the Team table
+- Make the HIGH alert threshold a parameter of find_alerts
 
 ## Unreleased
 
@@ -13,3 +14,4 @@ Example:
 - Use GitHub usernames instead of real names in the Team table.
 - Add Sources and Use of AI sections to the root README.
 - Start from the repository template
+
