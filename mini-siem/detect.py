@@ -15,11 +15,15 @@ def top_ips(entries, n=5):
 
 
 # --- rafervi: feature/alerts ---
-def find_alerts(entries, threshold=3):
+def find_alerts(entries, threshold=3, high_threshold=5):
+    """Alert for every IP with at least `threshold` failed logins.
+
+    The level is HIGH from `high_threshold` failed logins, otherwise MEDIUM.
+    """
     failed = Counter(e["ip"] for e in entries if e["event"] == "FAILED_LOGIN")
     alerts = []
     for ip, count in failed.most_common():
         if count >= threshold:
-            level = "HIGH" if count >= 5 else "MEDIUM"
+            level = "HIGH" if count >= high_threshold else "MEDIUM"
             alerts.append(f"{level}: {ip} had {count} failed logins")
     return alerts
