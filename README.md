@@ -1,53 +1,85 @@
-# Team project
-
-<!-- Replace the title with your project name. -->
+# Mini SIEM
 
 ## What this is
 
-<!-- One or two sentences: what does your app do, and who is it for?
-Right now it is the example "Things to bring". Replace it with your topic. -->
+A small Python web app for our team project. You paste fake log lines, the app stores them
+and shows event counts, the top source IPs, and alerts for repeated failed logins.
+It uses only made-up data (IPs from `192.0.2.0/24`, `198.51.100.0/24`, `203.0.113.0/24`).
+
 
 ## How to run it
 
-You need Python 3.10 or newer.
+The Mini-SIEM application is located in the `mini-siem` folder.
+
+First, enter the folder:
+
+```bash
+cd mini-siem
+```
+
+### macOS / Linux
 
 ```bash
 python3 -m venv .venv
-source .venv/bin/activate          # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
-uvicorn app.main:app --reload
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python app.py
 ```
 
-Then open http://127.0.0.1:8000 in your browser. Stop it with `Ctrl+C`.
+### Windows (PowerShell)
 
-The entries are kept in memory: after a restart the list is empty again.
+```powershell
+python -m venv .venv
+.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+python app.py
+```
+
+Open the application in your browser:
+
+`http://127.0.0.1:5000`
+
+Run the tests from the `mini-siem` folder:
+
+```bash
+python -m pytest
+```
 
 ## Team
 
-<!-- One row per person: GitHub username and what you mainly take care of.
-No real names: this repository is public. -->
+<!-- Each person adds ONE row in their first PR. All three GitHub usernames must be here. -->
 
-| GitHub | Role |
+| GitHub username | Parts |
 |---|---|
+| @Lurex225 | Log form, top IPs, README and CHANGELOG |
+| @tadiwachihota877-byte | Parser, storage, review guide |
+| @rafervi | Sample logs, event counts, alerts, glossary |
 
 ## How we work
 
-<!-- How your team uses Git. For example:
-- one branch per issue, named after it: `12-add-glossary`
-- every pull request needs one approval from another team member
-- the author merges after the approval
-- every pull request adds a line to CHANGELOG.md
--->
+- Every piece of work starts as an issue. Epics have the label `epic`.
+- One issue, one branch (`feature/...` or `docs/...`), one pull request.
+- The PR description says what and why and contains `closes #n`.
+- Nobody pushes to `main`. Every PR needs 1 approval.
+- Every PR adds one line to `CHANGELOG.md`.
+- Commit messages say what changed ("Add parse_line for auth log format").
+- Conflicts are solved on the laptop: merge `main` into the branch, fix, push.
+- Reviews: see [docs/how-we-review.md](docs/how-we-review.md)
 
 ## Sources
 
-<!-- One entry per source, added on the day you use it:
-- 2026-11-05: <title or link>, used for <what>
--->
+| Date | Source | What we used it for |
+|---|---|---|
+| 2026-11-10 | Flask documentation | Routes, templates, forms |
+| 2026-11-10 | Python docs: `sqlite3`, `ipaddress`, `collections.Counter` | Storage, IP validation, counting |
 
 ## Use of AI
 
-<!-- One entry per use, added on the day you use it:
-- 2026-11-05: <tool>, used for <what>, checked by <how you checked the result>
-"none" is a valid entry.
--->
+We used Claude (Anthropic) in a chat. This table lists what it was used for and how we checked the result.
+
+| Date | GitHub username | Tool | What for | How we checked it |
+|---|---|---|---|---|
+| 2026-11-09 | rafervi | Claude | Project idea (Mini SIEM), split of the work between us, drafts of issue texts and the README structure | We read the drafts, changed them to fit our repository and the assignment, and created the issues ourselves |
+| 2026-11-10 | rafervi | Claude | Reference code for the parser, storage, detection, app and tests | We read the code and ran `python -m pytest` before committing it |
+| 2026-11-17 | rafervi | Claude | Suggested shape of the MEDIUM and HIGH severity code and the test change in PR #5 | Ran `python -m pytest`, updated one test and added one for the new levels |
+| 2026-11-09 to 2026-12-09 | rafervi | Claude | Explanations of Git and GitHub steps and error messages, drafts of plans and README text | Ran every command ourselves and checked the result on github.com |
