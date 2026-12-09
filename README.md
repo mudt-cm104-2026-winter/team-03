@@ -44,13 +44,17 @@ More: [docs/how-to-run.md](docs/how-to-run.md)
 ## Sources
 
 | Date | Source | What we used it for |
-|---|---|
+|---|---|---|
 | 2026-11-10 | Flask documentation | Routes, templates, forms |
 | 2026-11-10 | Python docs: `sqlite3`, `ipaddress`, `collections.Counter` | Storage, IP validation, counting |
 
 ## Use of AI
 
-| Date | Tool | What for | How we checked it |
-|---|---|---|
-| 2026-11-09 | Claude | Project idea, split of tasks, drafts of issue texts and README template | Team read it, changed it to fit our repo and rules |
-| 2026-11-10 | Claude | Reference code for parser, storage, detection, app and tests; Git command guide | TODO: write what you really did (ran the tests, read every line, changed X) |
+We used Claude (Anthropic) in a chat. This table lists what it was used for and how we checked the result.
+
+| Date | GitHub username | Tool | What for | How we checked it |
+|---|---|---|---|---|
+| 2026-11-09 | rafervi | Claude | Project idea (Mini SIEM), split of the work between us, drafts of issue texts and the README structure | We read the drafts, changed them to fit our repository and the assignment, and created the issues ourselves |
+| 2026-11-10 | rafervi | Claude | Reference code for the parser, storage, detection, app and tests | We read the code and ran `python -m pytest` before committing it |
+| 2026-11-17 | rafervi | Claude | Suggested shape of the MEDIUM and HIGH severity code and the test change in PR #5 | Ran `python -m pytest`, updated one test and added one for the new levels |
+| 2026-11-09 to 2026-12-09 | rafervi | Claude | Explanations of Git and GitHub steps and error messages, drafts of plans and README text | Ran every command ourselves and checked the result on github.com |
