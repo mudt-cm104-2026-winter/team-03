@@ -6,19 +6,44 @@ A small Python web app for our team project. You paste fake log lines, the app s
 and shows event counts, the top source IPs, and alerts for repeated failed logins.
 It uses only made-up data (IPs from `192.0.2.0/24`, `198.51.100.0/24`, `203.0.113.0/24`).
 
+
 ## How to run it
 
+The Mini-SIEM application is located in the `mini-siem` folder.
+
+First, enter the folder:
+
 ```bash
-python -m venv .venv
-source .venv/bin/activate      # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
+cd mini-siem
+```
+
+### macOS / Linux
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
 python app.py
 ```
 
-Then open http://127.0.0.1:5000 and paste the content of `sample_logs.txt`.
-Run the tests with `python -m pytest`.
+### Windows (PowerShell)
 
-More: [docs/how-to-run.md](docs/how-to-run.md)
+```powershell
+python -m venv .venv
+.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+python app.py
+```
+
+Open the application in your browser:
+
+`http://127.0.0.1:5000`
+
+Run the tests from the `mini-siem` folder:
+
+```bash
+python -m pytest
+```
 
 ## Team
 
