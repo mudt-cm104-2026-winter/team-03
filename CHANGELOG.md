@@ -15,3 +15,5 @@ Example:
 - Add Sources and Use of AI sections to the root README.
 - Start from the repository template
 
+
+- Document how to run Mini-SIEM from the mini-siem folder.
