@@ -7,6 +7,8 @@ Example:
 -->
 - Add Sources and Use of AI sections to the root README- Use GitHub usernames instead of real names in the Team table
 - Make the HIGH alert threshold a parameter of find_alerts
+- Complete the Use of AI section with usernames and how we checked the result
+
 
 ## Unreleased
 
@@ -14,6 +16,3 @@ Example:
 - Use GitHub usernames instead of real names in the Team table.
 - Add Sources and Use of AI sections to the root README.
 - Start from the repository template
-
-
-- Document how to run Mini-SIEM from the mini-siem folder.
