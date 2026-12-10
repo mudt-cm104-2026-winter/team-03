@@ -1,6 +1,15 @@
 .git
+<<<<<<< HEAD
 **/.venv
 .env
 **/__pycache__
 **/.pytest_cache
 **/.dist
+=======
+.venv
+.env
+__pycache__
+*.db
+**/.venv
+**/__pycache__
+>>>>>>> ea8aa5d6f268777edf98e9033443b87deb2661a1

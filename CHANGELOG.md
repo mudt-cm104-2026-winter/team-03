@@ -16,4 +16,9 @@ Example:
 - Use GitHub usernames instead of real names in the Team table.
 - Add Sources and Use of AI sections to the root README.
 - Start from the repository template
+<<<<<<< HEAD
 - Rewrite glossary in our own words
+=======
+- Add .dockerignore
+- Document the container setup and Docker instructions.
+>>>>>>> ea8aa5d6f268777edf98e9033443b87deb2661a1

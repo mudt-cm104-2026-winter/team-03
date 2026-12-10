@@ -7,44 +7,50 @@ and shows event counts, the top source IPs, and alerts for repeated failed login
 It uses only made-up data (IPs from `192.0.2.0/24`, `198.51.100.0/24`, `203.0.113.0/24`).
 
 
+
 ## How to run it
 
 The Mini-SIEM application is located in the `mini-siem` folder.
 
+### With Docker
+
+    docker run -d --name mini-siem -p 8080:8000 lurex225/team-03:v1
+
+Then open http://localhost:8080.
+
+Or build it yourself:
+
+    docker build -t mini-siem:dev .
+
+### Without Docker
+
+The application can also be run directly with Python.
+
 First, enter the folder:
 
-```bash
-cd mini-siem
-```
+    cd mini-siem
 
-### macOS / Linux
+#### macOS / Linux
 
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
-python app.py
-```
+    python3 -m venv .venv
+    source .venv/bin/activate
+    python -m pip install -r requirements.txt
+    python app.py
 
-### Windows (PowerShell)
+#### Windows (PowerShell)
 
-```powershell
-python -m venv .venv
-.venv\Scripts\Activate.ps1
-python -m pip install -r requirements.txt
-python app.py
-```
+    python -m venv .venv
+    .venv\Scripts\Activate.ps1
+    python -m pip install -r requirements.txt
+    python app.py
 
 Open the application in your browser:
 
-`http://127.0.0.1:5000`
+http://127.0.0.1:5000
 
 Run the tests from the `mini-siem` folder:
 
-```bash
-python -m pytest
-```
-
+    python -m pytest
 ## Team
 
 <!-- Each person adds ONE row in their first PR. All three GitHub usernames must be here. -->
