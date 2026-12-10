@@ -1,9 +1,24 @@
-.git
-.venv
+
+# Git
+.git/
+
+# Python virtual environments
+.venv/
+**/.venv/
+
+# Environment variables and secrets
 .env
-__pycache__
+
+# Python cache
+__pycache__/
+**/__pycache__/
+
+# Database files
+*.db
 **/*.db
-**/.venv
-**/__pycache__
-**/.pytest_cache
-**/dist
+
+# Pytest cache
+**/.pytest_cache/
+
+# Distribution files
+**/dist/

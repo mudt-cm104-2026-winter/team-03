@@ -12,9 +12,12 @@ Example:
 
 ## Unreleased
 
+## Unreleased
+
 - Document the Mini-SIEM log entry format.
 - Use GitHub usernames instead of real names in the Team table.
 - Add Sources and Use of AI sections to the root README.
-- Start from the repository template
-- Add .dockerignore
-
+- Start from the repository template.
+- Rewrite glossary in our own words.
+- Add .dockerignore.
+- Document the container setup and Docker instructions.
