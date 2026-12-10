@@ -17,3 +17,4 @@ Example:
 - Add Sources and Use of AI sections to the root README.
 - Start from the repository template
 - Add .dockerignore
+- Document the container setup and Docker instructions.
