@@ -12,6 +12,8 @@ Example:
 
 ## Unreleased
 
+- Add operations documentation for Compose service management and database recovery.
+
 ## Unreleased
 
 - Document the Mini-SIEM log entry format.
