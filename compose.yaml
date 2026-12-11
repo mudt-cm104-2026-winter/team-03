@@ -1,0 +1,22 @@
+services:
+  app:
+    build: .
+    image: ramonferv/team-03:stage-2
+    ports:
+      - "8080:8000"
+    environment:
+      DATABASE_URL: postgresql://siem:${POSTGRES_PASSWORD}@db:5432/siem
+    depends_on:
+      - db
+    restart: on-failure
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: siem
+      POSTGRES_USER: siem
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    volumes:
+      - db-data:/var/lib/postgresql/data
+
+volumes:
+  db-data:
