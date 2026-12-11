@@ -89,3 +89,4 @@ We used Claude (Anthropic) in a chat. This table lists what it was used for and 
 | 2026-11-10 | rafervi | Claude | Reference code for the parser, storage, detection, app and tests | We read the code and ran `python -m pytest` before committing it |
 | 2026-11-17 | rafervi | Claude | Suggested shape of the MEDIUM and HIGH severity code and the test change in PR #5 | Ran `python -m pytest`, updated one test and added one for the new levels |
 | 2026-11-09 to 2026-12-09 | rafervi | Claude | Explanations of Git and GitHub steps and error messages, drafts of plans and README text | Ran every command ourselves and checked the result on github.com |
+| 2026-12-11 | tadiwachihota877-byte | ChatGPT | Drafted the architecture documentation and Mermaid diagram | Checked the documentation against compose.yaml, Dockerfile, db.py and app.py; ran git diff --check |
