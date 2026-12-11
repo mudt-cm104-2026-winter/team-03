@@ -23,3 +23,5 @@ Example:
 - Rewrite glossary in our own words.
 - Add .dockerignore.
 - Document the container setup and Docker instructions.
+
+- Add system architecture documentation and a Mermaid diagram.
